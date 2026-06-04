@@ -20,7 +20,7 @@ Isolation Forest (Unsupervised Machine Learning)
 ## 📁 Files
 - cyber_ids.py → Main Python code
 - data.csv → Dataset used for training/testing
-- screenshots → Output graphs and results
+
 
 ## 📈 Output
 - Normal traffic (blue points)
